@@ -46,6 +46,8 @@ npm run dev               # http://localhost:3000
 | `ADMIN_PASSWORD` | 后台管理员密码 | 默认 `goldencalf`（上线务必修改） |
 | `JWT_SECRET` | 会话 Cookie 签名密钥 | 用内置占位密钥，仅供本地 |
 | `NEXT_PUBLIC_SITE_URL` | 站点公开地址，用于 SEO/OG | 默认 `http://localhost:3000` |
+| `NEXT_PUBLIC_X_URL` | 金牛 X (Twitter) 主页链接 | 留空则前台不展示 X 图标 |
+| `NEXT_PUBLIC_TG_URL` | 金牛 Telegram 链接 | 留空则前台不展示 TG 图标 |
 
 ## 🏗️ 项目结构
 

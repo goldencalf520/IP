@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { GoldenCalfAvatar } from "./avatar";
 import { AdSlot } from "./ad-slot";
+import { SocialLinks } from "./social-links";
 import { ToolCardCompact } from "./tool-card";
 import { getTools } from "@/lib/data";
 import { Flame } from "lucide-react";
@@ -23,6 +24,7 @@ export async function Sidebar() {
         >
           认识金牛 →
         </Link>
+        <SocialLinks className="mt-3 justify-center" size="sm" />
       </div>
 
       <AdSlot placement="sidebar" />

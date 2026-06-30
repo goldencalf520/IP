@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { GoldenCalfAvatar } from "@/components/avatar";
 import { AdSlot } from "@/components/ad-slot";
+import { SocialLinks } from "@/components/social-links";
 import { getTools, getPosts } from "@/lib/data";
 import { Sparkles, Gift, Wrench } from "lucide-react";
 
@@ -23,6 +24,7 @@ export default async function AboutPage() {
           <span className="text-gold-gradient">GoldenCalf</span> · 金牛
         </h1>
         <p className="mt-2 text-muted">一头爱折腾工具的金牛 🐂 · 称号 goldencalf</p>
+        <SocialLinks className="mt-4 justify-center" />
       </div>
 
       {/* 数据 */}

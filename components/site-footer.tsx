@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { GoldenCalfLogo } from "./goldencalf-logo";
 import { AdSlot } from "./ad-slot";
+import { SocialLinks } from "./social-links";
 
 export function SiteFooter() {
   return (
@@ -16,6 +17,7 @@ export function SiteFooter() {
             <p className="mt-3 text-sm text-muted">
               金牛 · goldencalf 的私人工具库。分享真正好用的工具与资源，愿你也牛气冲天、效率满满。
             </p>
+            <SocialLinks className="mt-4" />
           </div>
           <div className="grid grid-cols-2 gap-x-12 gap-y-2 text-sm">
             <Link href="/tools" className="text-muted hover:text-gold-strong">工具库</Link>

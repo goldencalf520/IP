@@ -15,6 +15,10 @@ export const env = {
 
   /** 站点信息，用于 SEO 与分享。 */
   SITE_URL: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
+
+  /** 社交对接链接（金牛 IP 的 X / Telegram）。留空则不展示对应图标。 */
+  X_URL: process.env.NEXT_PUBLIC_X_URL ?? "",
+  TG_URL: process.env.NEXT_PUBLIC_TG_URL ?? "",
 } as const;
 
 /** 是否已接数据库（决定走真实数据还是 mock）。 */
