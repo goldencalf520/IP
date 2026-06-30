@@ -1,0 +1,112 @@
+@import "tailwindcss";
+
+/* ─────────────────────────────────────────────
+   GoldenCalf · 金牛主题
+   暖金色调，呼应金牛 IP 形象
+   ───────────────────────────────────────────── */
+:root {
+  --background: #fbf7ef;        /* 暖米白 */
+  --surface: #ffffff;           /* 卡片底 */
+  --surface-soft: #fdf6e6;      /* 浅金底 */
+  --foreground: #2b2417;        /* 深棕字 */
+  --muted: #8a7d63;             /* 次要字 */
+  --border: #ece2cc;            /* 描边 */
+
+  --gold: #d4a017;              /* 主金 */
+  --gold-strong: #b8860b;       /* 深金 */
+  --gold-soft: #f4e2b8;         /* 浅金 */
+  --gold-glow: #ffd96b;         /* 高光金 */
+  --accent: #c0392b;            /* 朱红点缀（呼应吉祥红） */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-soft: var(--surface-soft);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-gold: var(--gold);
+  --color-gold-strong: var(--gold-strong);
+  --color-gold-soft: var(--gold-soft);
+  --color-gold-glow: var(--gold-glow);
+  --color-accent: var(--accent);
+  --font-sans: var(--font-geist-sans);
+
+  --radius-card: 14px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #17130b;
+    --surface: #211a0f;
+    --surface-soft: #1d1709;
+    --foreground: #f3e9d2;
+    --muted: #b7a47e;
+    --border: #3a3018;
+    --gold-soft: #4a3a12;
+  }
+}
+
+* {
+  border-color: var(--border);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+/* 金色渐变文字工具类 */
+.text-gold-gradient {
+  background: linear-gradient(135deg, var(--gold-glow), var(--gold-strong));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* 金色发光边框 */
+.gold-ring {
+  box-shadow: 0 0 0 1px var(--gold-soft), 0 8px 24px -12px rgba(184, 134, 11, 0.45);
+}
+
+/* 文章正文排版 */
+.prose-gold {
+  line-height: 1.85;
+  color: var(--foreground);
+}
+.prose-gold h1, .prose-gold h2, .prose-gold h3 {
+  font-weight: 700;
+  margin: 1.6em 0 0.6em;
+  color: var(--foreground);
+}
+.prose-gold h2 { font-size: 1.4rem; border-left: 4px solid var(--gold); padding-left: 0.6rem; }
+.prose-gold h3 { font-size: 1.15rem; }
+.prose-gold p { margin: 0.9em 0; }
+.prose-gold a { color: var(--gold-strong); text-decoration: underline; text-underline-offset: 3px; }
+.prose-gold ul, .prose-gold ol { margin: 0.9em 0; padding-left: 1.4em; }
+.prose-gold li { margin: 0.35em 0; list-style: disc; }
+.prose-gold ol li { list-style: decimal; }
+.prose-gold img { border-radius: 12px; margin: 1.2em 0; }
+.prose-gold blockquote {
+  border-left: 4px solid var(--gold-soft);
+  background: var(--surface-soft);
+  padding: 0.6em 1em;
+  border-radius: 8px;
+  color: var(--muted);
+}
+.prose-gold code {
+  background: var(--surface-soft);
+  padding: 0.15em 0.4em;
+  border-radius: 6px;
+  font-size: 0.9em;
+}
+.prose-gold pre {
+  background: #1e1a0f;
+  color: #f3e9d2;
+  padding: 1em;
+  border-radius: 10px;
+  overflow-x: auto;
+}
+.prose-gold pre code { background: transparent; padding: 0; }
